@@ -10,7 +10,7 @@
     - [Alyssa's Findings](wiki/Setup-Information-Emulator-Setup-Alyssa's-Findings)
     - [Emily's Findings](wiki/Setup-Information-Emulator-Setup-Emily's-Findings)
   - [App Setup](#)
-    - [Your App Setup Page Here](wiki/Setup-Information-App-Setup-Your-App-Setup-Page)
+    - [Running an App on Pepper](wiki/Setup-Information-App-Setup-Running-an-App-on-Pepper)
 
 - [Product](#)
   - [Project Proposal](wiki/Project-Proposal)
