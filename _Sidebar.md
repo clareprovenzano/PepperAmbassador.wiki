@@ -1,10 +1,17 @@
 - [User Research](#)
   - [Stephanie](wiki/User-Research-Stephanie)
   - [Eva](wiki/User-Research-Eva)
+  - [CS 50 Findings](wiki/User-Research-CS50-Findings)
+
 
 - [Setup Information](#)
-  - [Your Setup Page Here](wiki/Setup-Information-Your-Setup-Page)
+  - [Emulator Setup](#)
+    - [Ben's Findings](wiki/Setup-Information-Emulator-Setup-Ben's-Findings)
+    - [Alyssa's Findings](wiki/Setup-Information-Emulator-Setup-Alyssa's-Findings)
+    - [Emily's Findings](wiki/Setup-Information-Emulator-Setup-Emily's-Findings)
+  - [App Setup](#)
+    - [Your App Setup Page Here](wiki/Setup-Information-App-Setup-Your-App-Setup-Page)
 
 - [Product](#)
-  - [Your Product Page Here](wiki/Product-Your-Product-Page)
-# 
+  - [Project Proposal](wiki/Project-Proposal)
+  - [Product Requirements Document](wiki/Product-Requirements-Document)
