@@ -15,3 +15,4 @@
 - [Product](#)
   - [Project Proposal](wiki/Project-Proposal)
   - [Product Requirements Document](wiki/Product-Requirements-Document)
+  - [Minimal Viable Product](wiki/Minimal-Viable-Product)
